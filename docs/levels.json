@@ -1,47 +1,31 @@
 {
-  "updated": "Thu Dec 03, 2026 08:33 AM PT",
+  "updated": "Thu Dec 03, 2026 05:29 PM PT",
   "date": "2026-12-03",
   "symbols": {
     "MNQ": [
       {
         "label": "ThuH + WH",
-        "price": 27768.75
-      },
-      {
-        "label": "ONH",
-        "price": 27610.75
-      },
-      {
-        "label": "WedH",
-        "price": 27553.0
+        "price": 27792.75
       },
       {
         "label": "pVAH",
-        "price": 27531.75
+        "price": 27763.0
       },
       {
         "label": "pPOC",
-        "price": 27495.0
+        "price": 27724.75
       },
       {
         "label": "pVAL",
-        "price": 27365.0
+        "price": 27496.25
       },
       {
         "label": "ThuL",
         "price": 27295.25
       },
       {
-        "label": "WedL",
-        "price": 27239.0
-      },
-      {
         "label": "PWH",
         "price": 27137.0
-      },
-      {
-        "label": "ONL",
-        "price": 27012.0
       },
       {
         "label": "WL",
@@ -55,43 +39,27 @@
     "NQ": [
       {
         "label": "ThuH + WH",
-        "price": 27768.75
-      },
-      {
-        "label": "ONH",
-        "price": 27610.75
-      },
-      {
-        "label": "WedH",
-        "price": 27553.0
+        "price": 27792.75
       },
       {
         "label": "pVAH",
-        "price": 27531.75
+        "price": 27763.0
       },
       {
         "label": "pPOC",
-        "price": 27495.0
+        "price": 27724.75
       },
       {
         "label": "pVAL",
-        "price": 27365.0
+        "price": 27496.25
       },
       {
         "label": "ThuL",
         "price": 27295.25
       },
       {
-        "label": "WedL",
-        "price": 27239.0
-      },
-      {
         "label": "PWH",
         "price": 27137.0
-      },
-      {
-        "label": "ONL",
-        "price": 27012.0
       },
       {
         "label": "WL",
@@ -104,32 +72,24 @@
     ],
     "MES": [
       {
-        "label": "WedH + WH",
+        "label": "WH",
         "price": 7438.25
       },
       {
+        "label": "ThuH",
+        "price": 7432.25
+      },
+      {
         "label": "pVAH",
-        "price": 7432.75
+        "price": 7426.5
       },
       {
         "label": "pPOC",
-        "price": 7426.0
-      },
-      {
-        "label": "ONH",
-        "price": 7424.75
-      },
-      {
-        "label": "ThuH",
-        "price": 7420.0
+        "price": 7409.5
       },
       {
         "label": "pVAL",
-        "price": 7411.75
-      },
-      {
-        "label": "WedL",
-        "price": 7393.0
+        "price": 7385.75
       },
       {
         "label": "ThuL",
@@ -138,10 +98,6 @@
       {
         "label": "PWH",
         "price": 7320.75
-      },
-      {
-        "label": "ONL",
-        "price": 7315.5
       },
       {
         "label": "WL",
@@ -154,32 +110,24 @@
     ],
     "ES": [
       {
-        "label": "WedH + WH",
+        "label": "WH",
         "price": 7438.25
       },
       {
+        "label": "ThuH",
+        "price": 7432.25
+      },
+      {
         "label": "pVAH",
-        "price": 7432.75
+        "price": 7426.5
       },
       {
         "label": "pPOC",
-        "price": 7426.0
-      },
-      {
-        "label": "ONH",
-        "price": 7424.75
-      },
-      {
-        "label": "ThuH",
-        "price": 7420.0
+        "price": 7409.5
       },
       {
         "label": "pVAL",
-        "price": 7411.75
-      },
-      {
-        "label": "WedL",
-        "price": 7393.0
+        "price": 7385.75
       },
       {
         "label": "ThuL",
@@ -188,10 +136,6 @@
       {
         "label": "PWH",
         "price": 7320.75
-      },
-      {
-        "label": "ONL",
-        "price": 7315.5
       },
       {
         "label": "WL",
