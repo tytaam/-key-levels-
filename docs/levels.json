@@ -1,6 +1,6 @@
 {
-  "updated": "Tue Dec 15, 2026 10:58 PM PT",
-  "date": "2026-12-15",
+  "updated": "Wed Dec 16, 2026 03:55 AM PT",
+  "date": "2026-12-16",
   "symbols": {
     "MNQ": [
       {
@@ -9,7 +9,7 @@
       },
       {
         "label": "WH",
-        "price": 26770.5
+        "price": 26767.5
       },
       {
         "label": "TueH",
@@ -51,7 +51,7 @@
       },
       {
         "label": "WH",
-        "price": 26770.5
+        "price": 26767.5
       },
       {
         "label": "TueH",
@@ -104,12 +104,12 @@
         "price": 7040.0
       },
       {
-        "label": "pPOC",
-        "price": 7010.75
+        "label": "ONH",
+        "price": 7017.75
       },
       {
-        "label": "ONH",
-        "price": 7010.25
+        "label": "pPOC",
+        "price": 7010.75
       },
       {
         "label": "PWL",
@@ -146,12 +146,12 @@
         "price": 7040.0
       },
       {
-        "label": "pPOC",
-        "price": 7010.75
+        "label": "ONH",
+        "price": 7017.75
       },
       {
-        "label": "ONH",
-        "price": 7010.25
+        "label": "pPOC",
+        "price": 7010.75
       },
       {
         "label": "PWL",
