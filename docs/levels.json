@@ -1,5 +1,5 @@
 {
-  "updated": "Wed Dec 16, 2026 02:12 PM PT",
+  "updated": "Wed Dec 16, 2026 10:38 PM PT",
   "date": "2026-12-16",
   "symbols": {
     "MNQ": [
@@ -8,43 +8,31 @@
         "price": 27120.0
       },
       {
-        "label": "WH",
-        "price": 26770.5
+        "label": "ONH + WH",
+        "price": 26885.0
       },
       {
         "label": "WedH",
         "price": 26646.25
       },
       {
-        "label": "TueH",
-        "price": 26544.0
-      },
-      {
-        "label": "ONH",
-        "price": 26424.25
+        "label": "ONL",
+        "price": 26500.5
       },
       {
         "label": "pVAH",
-        "price": 26375.75
+        "price": 26426.5
       },
       {
         "label": "pPOC",
-        "price": 26273.0
+        "price": 26280.75
       },
       {
-        "label": "pVAL",
-        "price": 26192.0
-      },
-      {
-        "label": "WedL",
+        "label": "pVAL + WedL",
         "price": 26062.0
       },
       {
-        "label": "TueL",
-        "price": 26001.0
-      },
-      {
-        "label": "ONL + WL",
+        "label": "WL",
         "price": 25811.5
       },
       {
@@ -58,43 +46,31 @@
         "price": 27120.0
       },
       {
-        "label": "WH",
-        "price": 26770.5
+        "label": "ONH + WH",
+        "price": 26885.0
       },
       {
         "label": "WedH",
         "price": 26646.25
       },
       {
-        "label": "TueH",
-        "price": 26544.0
-      },
-      {
-        "label": "ONH",
-        "price": 26424.25
+        "label": "ONL",
+        "price": 26500.5
       },
       {
         "label": "pVAH",
-        "price": 26375.75
+        "price": 26426.5
       },
       {
         "label": "pPOC",
-        "price": 26273.0
+        "price": 26280.75
       },
       {
-        "label": "pVAL",
-        "price": 26192.0
-      },
-      {
-        "label": "WedL",
+        "label": "pVAL + WedL",
         "price": 26062.0
       },
       {
-        "label": "TueL",
-        "price": 26001.0
-      },
-      {
-        "label": "ONL + WL",
+        "label": "WL",
         "price": 25811.5
       },
       {
@@ -112,8 +88,8 @@
         "price": 7194.25
       },
       {
-        "label": "TueH",
-        "price": 7094.5
+        "label": "ONH",
+        "price": 7089.75
       },
       {
         "label": "WedH",
@@ -121,15 +97,15 @@
       },
       {
         "label": "pVAH",
-        "price": 7040.0
-      },
-      {
-        "label": "ONH",
-        "price": 7017.75
+        "price": 7056.25
       },
       {
         "label": "pPOC",
-        "price": 7010.75
+        "price": 7045.25
+      },
+      {
+        "label": "ONL",
+        "price": 7029.25
       },
       {
         "label": "PWL",
@@ -137,18 +113,14 @@
       },
       {
         "label": "pVAL",
-        "price": 6988.0
-      },
-      {
-        "label": "TueL",
-        "price": 6957.5
+        "price": 6982.0
       },
       {
         "label": "WedL",
         "price": 6948.75
       },
       {
-        "label": "ONL + WL",
+        "label": "WL",
         "price": 6922.25
       }
     ],
@@ -162,8 +134,8 @@
         "price": 7194.25
       },
       {
-        "label": "TueH",
-        "price": 7094.5
+        "label": "ONH",
+        "price": 7089.75
       },
       {
         "label": "WedH",
@@ -171,15 +143,15 @@
       },
       {
         "label": "pVAH",
-        "price": 7040.0
-      },
-      {
-        "label": "ONH",
-        "price": 7017.75
+        "price": 7056.25
       },
       {
         "label": "pPOC",
-        "price": 7010.75
+        "price": 7045.25
+      },
+      {
+        "label": "ONL",
+        "price": 7029.25
       },
       {
         "label": "PWL",
@@ -187,18 +159,14 @@
       },
       {
         "label": "pVAL",
-        "price": 6988.0
-      },
-      {
-        "label": "TueL",
-        "price": 6957.5
+        "price": 6982.0
       },
       {
         "label": "WedL",
         "price": 6948.75
       },
       {
-        "label": "ONL + WL",
+        "label": "WL",
         "price": 6922.25
       }
     ]
