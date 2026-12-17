@@ -1,15 +1,23 @@
 {
-  "updated": "Wed Dec 16, 2026 10:38 PM PT",
-  "date": "2026-12-16",
+  "updated": "Thu Dec 17, 2026 10:59 AM PT",
+  "date": "2026-12-17",
   "symbols": {
     "MNQ": [
+      {
+        "label": "ThuH + WH",
+        "price": 27628.5
+      },
       {
         "label": "PWH",
         "price": 27120.0
       },
       {
-        "label": "ONH + WH",
-        "price": 26885.0
+        "label": "ONH",
+        "price": 27064.5
+      },
+      {
+        "label": "ThuL",
+        "price": 26985.0
       },
       {
         "label": "WedH",
@@ -42,12 +50,20 @@
     ],
     "NQ": [
       {
+        "label": "ThuH + WH",
+        "price": 27628.5
+      },
+      {
         "label": "PWH",
         "price": 27120.0
       },
       {
-        "label": "ONH + WH",
-        "price": 26885.0
+        "label": "ONH",
+        "price": 27064.5
+      },
+      {
+        "label": "ThuL",
+        "price": 26985.0
       },
       {
         "label": "WedH",
@@ -84,12 +100,16 @@
         "price": 7331.0
       },
       {
-        "label": "WH",
-        "price": 7194.25
+        "label": "ThuH + WH",
+        "price": 7253.75
       },
       {
         "label": "ONH",
-        "price": 7089.75
+        "price": 7129.5
+      },
+      {
+        "label": "ThuL",
+        "price": 7120.0
       },
       {
         "label": "WedH",
@@ -130,12 +150,16 @@
         "price": 7331.0
       },
       {
-        "label": "WH",
-        "price": 7194.25
+        "label": "ThuH + WH",
+        "price": 7253.75
       },
       {
         "label": "ONH",
-        "price": 7089.75
+        "price": 7129.5
+      },
+      {
+        "label": "ThuL",
+        "price": 7120.0
       },
       {
         "label": "WedH",
