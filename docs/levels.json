@@ -1,23 +1,27 @@
 {
-  "updated": "Thu Dec 17, 2026 09:55 PM PT",
-  "date": "2026-12-17",
+  "updated": "Fri Dec 18, 2026 10:53 AM PT",
+  "date": "2026-12-18",
   "symbols": {
     "MNQ": [
       {
-        "label": "WH",
-        "price": 27724.25
+        "label": "FriH + WH",
+        "price": 28092.75
       },
       {
         "label": "pVAH + ThuH",
         "price": 27712.0
       },
       {
+        "label": "ONH",
+        "price": 27644.0
+      },
+      {
         "label": "pPOC",
         "price": 27602.25
       },
       {
-        "label": "ONH",
-        "price": 27547.0
+        "label": "FriL",
+        "price": 27519.25
       },
       {
         "label": "ONL",
@@ -46,20 +50,24 @@
     ],
     "NQ": [
       {
-        "label": "WH",
-        "price": 27724.25
+        "label": "FriH + WH",
+        "price": 28092.75
       },
       {
         "label": "pVAH + ThuH",
         "price": 27712.0
       },
       {
+        "label": "ONH",
+        "price": 27644.0
+      },
+      {
         "label": "pPOC",
         "price": 27602.25
       },
       {
-        "label": "ONH",
-        "price": 27547.0
+        "label": "FriL",
+        "price": 27519.25
       },
       {
         "label": "ONL",
@@ -88,12 +96,16 @@
     ],
     "MES": [
       {
+        "label": "FriH + WH",
+        "price": 7383.75
+      },
+      {
         "label": "PWH",
         "price": 7331.0
       },
       {
-        "label": "WH",
-        "price": 7276.75
+        "label": "ONH",
+        "price": 7273.75
       },
       {
         "label": "pVAH + ThuH",
@@ -104,8 +116,8 @@
         "price": 7258.25
       },
       {
-        "label": "ONH",
-        "price": 7251.25
+        "label": "FriL",
+        "price": 7242.25
       },
       {
         "label": "ONL",
@@ -130,12 +142,16 @@
     ],
     "ES": [
       {
+        "label": "FriH + WH",
+        "price": 7383.75
+      },
+      {
         "label": "PWH",
         "price": 7331.0
       },
       {
-        "label": "WH",
-        "price": 7276.75
+        "label": "ONH",
+        "price": 7273.75
       },
       {
         "label": "pVAH + ThuH",
@@ -146,8 +162,8 @@
         "price": 7258.25
       },
       {
-        "label": "ONH",
-        "price": 7251.25
+        "label": "FriL",
+        "price": 7242.25
       },
       {
         "label": "ONL",
