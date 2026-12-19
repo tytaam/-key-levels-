@@ -1,11 +1,15 @@
 {
-  "updated": "Fri Dec 18, 2026 10:53 AM PT",
+  "updated": "Fri Dec 18, 2026 09:43 PM PT",
   "date": "2026-12-18",
   "symbols": {
     "MNQ": [
       {
-        "label": "FriH + WH",
-        "price": 28092.75
+        "label": "WH",
+        "price": 28153.25
+      },
+      {
+        "label": "FriH",
+        "price": 28136.25
       },
       {
         "label": "pVAH + ThuH",
@@ -50,8 +54,12 @@
     ],
     "NQ": [
       {
-        "label": "FriH + WH",
-        "price": 28092.75
+        "label": "WH",
+        "price": 28153.25
+      },
+      {
+        "label": "FriH",
+        "price": 28136.25
       },
       {
         "label": "pVAH + ThuH",
