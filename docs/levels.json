@@ -1,11 +1,15 @@
 {
-  "updated": "Wed Dec 23, 2026 10:44 PM PT",
-  "date": "2026-12-23",
+  "updated": "Thu Dec 24, 2026 11:58 AM PT",
+  "date": "2026-12-24",
   "symbols": {
     "MNQ": [
       {
-        "label": "WH",
-        "price": 28342.25
+        "label": "ThuH + WH",
+        "price": 28389.5
+      },
+      {
+        "label": "ThuL",
+        "price": 28185.25
       },
       {
         "label": "WedH",
@@ -42,8 +46,12 @@
     ],
     "NQ": [
       {
-        "label": "WH",
-        "price": 28342.25
+        "label": "ThuH + WH",
+        "price": 28389.5
+      },
+      {
+        "label": "ThuL",
+        "price": 28185.25
       },
       {
         "label": "WedH",
@@ -80,8 +88,12 @@
     ],
     "MES": [
       {
-        "label": "WH",
-        "price": 7464.5
+        "label": "ThuH + WH",
+        "price": 7499.75
+      },
+      {
+        "label": "ThuL",
+        "price": 7457.75
       },
       {
         "label": "pVAH + WedH",
@@ -114,8 +126,12 @@
     ],
     "ES": [
       {
-        "label": "WH",
-        "price": 7464.5
+        "label": "ThuH + WH",
+        "price": 7499.75
+      },
+      {
+        "label": "ThuL",
+        "price": 7457.75
       },
       {
         "label": "pVAH + WedH",
