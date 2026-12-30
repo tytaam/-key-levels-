@@ -1,6 +1,6 @@
 {
-  "updated": "Tue Dec 29, 2026 11:18 PM PT",
-  "date": "2026-12-29",
+  "updated": "Wed Dec 30, 2026 12:46 PM PT",
+  "date": "2026-12-30",
   "symbols": {
     "MNQ": [
       {
@@ -17,7 +17,11 @@
       },
       {
         "label": "ONH",
-        "price": 28169.5
+        "price": 28196.0
+      },
+      {
+        "label": "WedH",
+        "price": 28150.25
       },
       {
         "label": "pVAH",
@@ -40,8 +44,8 @@
         "price": 27962.75
       },
       {
-        "label": "WL",
-        "price": 27861.0
+        "label": "WedL + WL",
+        "price": 27631.0
       },
       {
         "label": "PWL",
@@ -63,7 +67,11 @@
       },
       {
         "label": "ONH",
-        "price": 28169.5
+        "price": 28196.0
+      },
+      {
+        "label": "WedH",
+        "price": 28150.25
       },
       {
         "label": "pVAH",
@@ -86,8 +94,8 @@
         "price": 27962.75
       },
       {
-        "label": "WL",
-        "price": 27861.0
+        "label": "WedL + WL",
+        "price": 27631.0
       },
       {
         "label": "PWL",
@@ -109,11 +117,15 @@
       },
       {
         "label": "ONH",
-        "price": 7471.0
+        "price": 7472.0
       },
       {
         "label": "pVAH",
         "price": 7460.75
+      },
+      {
+        "label": "WedH",
+        "price": 7460.5
       },
       {
         "label": "pPOC",
@@ -128,8 +140,12 @@
         "price": 7441.75
       },
       {
-        "label": "TueL + WL",
+        "label": "TueL",
         "price": 7438.0
+      },
+      {
+        "label": "WedL + WL",
+        "price": 7359.0
       },
       {
         "label": "PWL",
@@ -151,11 +167,15 @@
       },
       {
         "label": "ONH",
-        "price": 7471.0
+        "price": 7472.0
       },
       {
         "label": "pVAH",
         "price": 7460.75
+      },
+      {
+        "label": "WedH",
+        "price": 7460.5
       },
       {
         "label": "pPOC",
@@ -170,8 +190,12 @@
         "price": 7441.75
       },
       {
-        "label": "TueL + WL",
+        "label": "TueL",
         "price": 7438.0
+      },
+      {
+        "label": "WedL + WL",
+        "price": 7359.0
       },
       {
         "label": "PWL",
