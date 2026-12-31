@@ -1,6 +1,6 @@
 {
-  "updated": "Wed Dec 30, 2026 11:22 PM PT",
-  "date": "2026-12-30",
+  "updated": "Thu Dec 31, 2026 12:55 PM PT",
+  "date": "2026-12-31",
   "symbols": {
     "MNQ": [
       {
@@ -28,20 +28,28 @@
         "price": 27788.25
       },
       {
-        "label": "ONL",
-        "price": 27719.25
+        "label": "ThuH",
+        "price": 27787.5
       },
       {
         "label": "pVAL",
         "price": 27657.25
       },
       {
-        "label": "WedL + WL",
+        "label": "WedL",
         "price": 27631.0
+      },
+      {
+        "label": "ONL",
+        "price": 27584.25
       },
       {
         "label": "PWL",
         "price": 27577.75
+      },
+      {
+        "label": "ThuL + WL",
+        "price": 27267.0
       }
     ],
     "NQ": [
@@ -70,20 +78,28 @@
         "price": 27788.25
       },
       {
-        "label": "ONL",
-        "price": 27719.25
+        "label": "ThuH",
+        "price": 27787.5
       },
       {
         "label": "pVAL",
         "price": 27657.25
       },
       {
-        "label": "WedL + WL",
+        "label": "WedL",
         "price": 27631.0
+      },
+      {
+        "label": "ONL",
+        "price": 27584.25
       },
       {
         "label": "PWL",
         "price": 27577.75
+      },
+      {
+        "label": "ThuL + WL",
+        "price": 27267.0
       }
     ],
     "MES": [
@@ -112,20 +128,28 @@
         "price": 7388.75
       },
       {
-        "label": "ONL",
-        "price": 7363.0
+        "label": "ThuH",
+        "price": 7377.5
       },
       {
         "label": "pVAL",
         "price": 7359.5
       },
       {
-        "label": "WedL + WL",
+        "label": "WedL",
         "price": 7359.0
+      },
+      {
+        "label": "ONL",
+        "price": 7346.25
       },
       {
         "label": "PWL",
         "price": 7344.25
+      },
+      {
+        "label": "ThuL + WL",
+        "price": 7272.0
       }
     ],
     "ES": [
@@ -154,20 +178,28 @@
         "price": 7388.75
       },
       {
-        "label": "ONL",
-        "price": 7363.0
+        "label": "ThuH",
+        "price": 7377.5
       },
       {
         "label": "pVAL",
         "price": 7359.5
       },
       {
-        "label": "WedL + WL",
+        "label": "WedL",
         "price": 7359.0
+      },
+      {
+        "label": "ONL",
+        "price": 7346.25
       },
       {
         "label": "PWL",
         "price": 7344.25
+      },
+      {
+        "label": "ThuL + WL",
+        "price": 7272.0
       }
     ]
   }
